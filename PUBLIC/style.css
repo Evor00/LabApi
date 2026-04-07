@@ -1,0 +1,56 @@
+body {
+  color: white;
+  text-align: center;
+}
+
+form {
+  margin: 20px;
+}
+
+input {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 8px;
+  border: none;
+}
+
+button {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.delete {
+  background: red;
+  color: white;
+}
+
+.edit {
+  background: green;
+  color: white;
+}
+
+/* TABLA */
+table {
+  width: 90%;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #334155;
+}
+
+th {
+  background: #1e293b;
+}
+
+tr:hover {
+  background: #1e293b;
+}
